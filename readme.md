@@ -61,7 +61,9 @@ https://wordpress.org/plugins/sleekode-interactive-maps/
 
 Documentation is currently being prepared.
 
-For support, bug reports, or feature requests, please use GitHub Issues.
+For support, bug reports, or feature requests, please use:
+
+https://github.com/Sleekode/sleekode-interactive-maps/issues
 
 ## 🤝 Contributing
 
