@@ -1,24 +1,30 @@
 ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4)
 ![License](https://img.shields.io/badge/License-GPLv2+-green)
+![Version](https://img.shields.io/github/v/release/Sleekode/sleekode-interactive-maps)
+![Downloads](https://img.shields.io/wordpress/plugin/dt/sleekode-interactive-maps)
 
 # Sleekode Interactive Maps
 
 ![Sleekode Interactive Maps](images/banner-1544x500.png)
 
+Official WordPress Plugin:
+
+https://wordpress.org/plugins/sleekode-interactive-maps/
+
 Sleekode Interactive Maps is a lightweight interactive mapping plugin for WordPress powered by Leaflet.js and OpenStreetMap. Create location directories, store maps, tourist guides, and interactive maps without requiring a Google Maps API key.
 
 ## ✨ Features
 
-- OpenStreetMap (No Google Maps API)
-- Leaflet.js
+- OpenStreetMap (No Google Maps API required)
+- Leaflet.js powered
 - Marker clustering
 - Category filtering
 - Current location
 - Multiple map layers
-- CSV import
+- CSV import / export
 - JSON backup
-- Responsive popups
+- Responsive popup cards
 - Drag & Drop marker editor
 
 ## 📷 Screenshots
@@ -41,15 +47,21 @@ Sleekode Interactive Maps is a lightweight interactive mapping plugin for WordPr
 
 ## 🚀 Installation
 
-1. Install from WordPress.org
-2. Activate the plugin
-3. Create markers
-4. Add:
-   [sleekode_map]
+Install from the official WordPress Plugin Directory:
+
+https://wordpress.org/plugins/sleekode-interactive-maps/
+
+1. Activate the plugin.
+2. Create your markers.
+3. Insert:
+
+[sleekode_map]
 
 ## 📖 Documentation
 
-Documentation will be available after the initial WordPress.org release.
+Documentation is currently being prepared.
+
+For support, bug reports, or feature requests, please use GitHub Issues.
 
 ## 🤝 Contributing
 
