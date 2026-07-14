@@ -9,7 +9,7 @@ function sleekode_register_post_type() {
 	register_post_type( 'sleekode_marker',
 		array(
 			'labels' => array(
-				'name' => __( 'Sleekode Markers', 'sleekode-interactive-maps' ),
+				'name' => __( 'Sleekode Map Markers', 'sleekode-interactive-maps' ),
 				'singular_name' => __( 'Marker', 'sleekode-interactive-maps' ),
 			),
 			'public' => true,

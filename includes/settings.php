@@ -10,8 +10,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 function sleekode_settings_menu() {
 
 	add_options_page(
-		__( 'Sleekode Settings', 'sleekode-interactive-maps' ),
-		__( 'Sleekode', 'sleekode-interactive-maps' ),
+		__( 'Sleekode Interactive Maps Settings', 'sleekode-interactive-maps' ),
+		__( 'Sleekode Interactive Maps', 'sleekode-interactive-maps' ),
 		'manage_options',
 		'sleekode-settings',
 		'sleekode_settings_page'
@@ -84,7 +84,7 @@ function sleekode_settings_page() {
 			<div class="notice notice-success is-dismissible">
 				<p>
 					<?php esc_html_e(
-						'All Sleekode data has been deleted.',
+						'All Sleekode Map data has been deleted.',
 						'sleekode-interactive-maps'
 					); ?>
 				</p>
@@ -166,7 +166,7 @@ function sleekode_settings_page() {
 		?>
 
 		<h1>
-			<?php esc_html_e( 'Sleekode Settings', 'sleekode-interactive-maps' ); ?>
+			<?php esc_html_e( 'Sleekode Interactive Maps Settings', 'sleekode-interactive-maps' ); ?>
 		</h1>
 
 		<form method="post" action="options.php">
@@ -229,7 +229,7 @@ function sleekode_settings_page() {
 
 		<p>
 			<?php esc_html_e(
-				'Export or import all Sleekode categories and markers.',
+				'Export or import all Sleekode Map categories and markers.',
 				'sleekode-interactive-maps'
 			); ?>
 		</p>
