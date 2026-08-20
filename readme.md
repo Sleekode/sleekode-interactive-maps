@@ -71,6 +71,29 @@ Bug reports, feature requests, and pull requests are welcome.
 
 If you find an issue, please open an Issue before submitting a Pull Request.
 
+## 📋 Changelog
+
+### 1.0.1
+- Tested compatibility with WordPress 7.1.
+- Updated the tested WordPress version to 7.1.
+
+### 1.0.0
+- Initial public release.
+- Interactive OpenStreetMap maps
+- Marker management
+- Category filtering
+- Marker clustering
+- Current location detection
+- Drag-and-drop marker editor
+- Multiple map layers
+- Rich popup cards
+- JSON export
+- JSON import
+- CSV import
+- CSV template download
+- Bulk delete tool
+- Translation ready
+
 ## 📄 License
 
 This project is licensed under the GPL-2.0-or-later license.
